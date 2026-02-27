@@ -1,0 +1,106 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 360px;
+  background: radial-gradient(circle at top, #f1ecee 0%, var(--offwhite) 45%);
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.avatar-wrap img {
+  width: 166px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+}
+
+h1 {
+  font-family: 'Allura', cursive;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--text-main);
+  margin: 12px 0 4px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: var(--gold);
+  margin: 0;
+}
+
+.crefito {
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+.desc,
+.location {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.desc {
+  margin: 16px 0 8px;
+  color: var(--text-main);
+}
+
+.location {
+  color: var(--text-soft);
+}
+
+.btn {
+  max-width: 250px;
+  margin: 20px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 4px 10px;
+  background: linear-gradient(135deg, #ffe2a8, #e3b652);
+  color: #3a3a3a;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--offwhite);
+}
+
+.btn:hover,
+.btn:active {
+  border: 1px solid var(--text-main);
+  color: var(--offwhite);
+  transition: 0.5s;
+}
+.arrow {
+  font-size: 1.5rem;
+}
+
+/* versao deskto */
+
+@media (min-width: 1024px) {
+  .card {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: center;
+    text-align: center;
+  }
+
+  .avatar-wrap {
+    grid-column: 1;
+    display: flex;
+    justify-content: center; /* centro horizontal */
+    align-items: center;
+  }
+
+  .avatar-wrap img {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+  }
+
+  /* tudo que NÃO é foto vai para a coluna da direita */
+  .info {
+    grid-column: 2;
+  }
+}

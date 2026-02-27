@@ -1,0 +1,40 @@
+:root {
+  --gold: #c7a43a;
+  --offwhite: #fff9f3;
+  --text-main: #3a3a3a;
+  --text-soft: #8c8c8c;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--gold) url('./assets/background.png') no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* máscara */
+body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.336);
+
+  /* background: rgba(255, 255, 255, 0.493); */
+  z-index: 0;
+}
+
+/* garante que o conteúdo fique acima */
+body > * {
+  position: relative;
+  z-index: 1;
+}
